@@ -87,7 +87,6 @@ https://gitcode.net/mirrors/<group:name>/<project:name>
 
 **Github 加速计划提示页面如下**
 
-![Github 加速计划](uploads/5930cf6876fc743b17e18d4e795de435/image.png)
 
 链接地址格式为 `https://link.csdn.net/?target=https://github.com/MegEngine/MegEngine`
 
